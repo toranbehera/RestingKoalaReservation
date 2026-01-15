@@ -1,0 +1,17 @@
+[
+    {
+        "menuItemID": 1,
+        "title": "Margherita Pizza",
+        "price": 11.00
+    },
+    {
+        "menuItemID": 2,
+        "title": "Pepperoni Pizza",
+        "price": 13.00
+    },
+    {
+        "menuItemID": 3,
+        "title": "Spaghetti Carbonara",
+        "price": 10.00
+    }
+]

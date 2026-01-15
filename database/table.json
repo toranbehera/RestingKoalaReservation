@@ -1,0 +1,62 @@
+[
+    {
+        "tableNum": 1,
+        "tableStatus": "Free",
+        "maxCapacity": 4
+    },
+    {
+        "tableNum": 2,
+        "tableStatus": "Free",
+        "maxCapacity": 6
+    },
+    {
+        "tableNum": 3,
+        "tableStatus": "Free",
+        "maxCapacity": 2
+    },
+    {
+        "tableNum": 4,
+        "tableStatus": "Free",
+        "maxCapacity": 8
+    },
+    {
+        "tableNum": 5,
+        "tableStatus": "Free",
+        "maxCapacity": 4
+    },
+    {
+        "tableNum": 6,
+        "tableStatus": "Free",
+        "maxCapacity": 6
+    },
+    {
+        "tableNum": 7,
+        "tableStatus": "Free",
+        "maxCapacity": 4
+    },
+    {
+        "tableNum": 8,
+        "tableStatus": "Free",
+        "maxCapacity": 2
+    },
+    {
+        "tableNum": 9,
+        "tableStatus": "Free",
+        "maxCapacity": 6
+    },
+    {
+        "tableNum": 10,
+        "tableStatus": "Free",
+        "maxCapacity": 8
+    },
+    {
+        "tableNum": 11,
+        "tableStatus": "Free",
+        "maxCapacity": 4
+    },
+    {
+        "tableNum": 12,
+        "tableStatus": "Free",
+        "maxCapacity": 6
+    }
+]

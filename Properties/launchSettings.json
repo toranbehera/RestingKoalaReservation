@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SWE30003RKR": {
+      "commandName": "Project",
+      "commandLineArgs": "dotnet run waiter"
+    }
+  }
+}

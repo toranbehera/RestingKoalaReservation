@@ -1,0 +1,20 @@
+[
+    {
+        "employeeId": "102781027",
+        "name": "Waiter 1",
+        "password": "password",
+        "role": "Waiter"
+    },
+    {
+        "employeeId": "102781028",
+        "name": "Waiter 2",
+        "password": "password2",
+        "role": "Waiter"
+    },
+    {
+        "employeeId": "203782038",
+        "name": "Manager 1",
+        "password": "admin123",
+        "role": "Manager"
+    }
+]
